@@ -63,7 +63,6 @@ TI_TEST_BASE:append:armv7ve = " \
 
 TI_TEST_AUDIO = "\
     alsa-utils \
-    pulseaudio-misc \
 "
 
 TI_TEST_EXTRAS_OPENCL = " \
