@@ -1,5 +1,11 @@
 meta-ti-test provides an additional packagegroup ti-test and some of the recipes that go into that group
 
+NOTE: In order to build ffmpeg and mpv that are used by the ti-test
+packagegroup, you need to accept commercial licenses by loading the
+corresponding config fragment from local.conf or distro.conf:
+
+OE_FRAGMENTS += "meta-ti-test/accept-commercial-license"
+
 This layer works with the latest Yocto Project and tracks the "master"
 branches of the corresponding layers:
 

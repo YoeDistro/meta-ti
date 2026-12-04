@@ -1,4 +1,4 @@
-FILESEXTRAPATHS:prepend := "${TITESTBASE}/recipes-devtools/ltp-ddt/ltp-ddt:"
+FILESEXTRAPATHS:prepend := "${LAYERDIR_meta-ti-test}/recipes-devtools/ltp-ddt/ltp-ddt:"
 
 require ltp_${PV}.inc
 

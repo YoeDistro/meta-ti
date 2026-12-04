@@ -75,3 +75,5 @@ SRC_URI += "\
     file://0002-avoid-using-deprecated-ERR_get_error_line.patch \
     file://0003-use-pkcs11-provider-for-OPENSSL-MAJOR-3.patch \
 "
+
+RECIPE_HOSTTOOLS += "lz4c"
