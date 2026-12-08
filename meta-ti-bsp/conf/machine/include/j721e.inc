@@ -15,9 +15,8 @@ TFA_BOARD = "generic"
 
 OPTEEMACHINE = "k3-j721e"
 
-TI_VXE_VXD_DRIVER = "ti-vxe-vxd-driver"
-TI_VXE_VXD_DRIVER:bsp-ti-6_6 = ""
-TI_VXE_VXD_DRIVER:bsp-ti-6_18 = ""
+TI_VXE_VXD_DRIVER ?= ""
+TI_VXE_VXD_DRIVER:bsp-ti-6_12 = "ti-vxe-vxd-driver"
 
 MACHINE_ESSENTIAL_EXTRA_RRECOMMENDS += "cadence-mhdp-fw vxd-dec-fw ti-eth-fw-j721e ${TI_VXE_VXD_DRIVER}"
 
