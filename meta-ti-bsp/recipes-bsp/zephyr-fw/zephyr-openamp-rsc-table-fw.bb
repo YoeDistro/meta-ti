@@ -54,8 +54,8 @@ INHIBIT_DEFAULT_DEPS = "1"
 INSANE_SKIP:${PN} += "arch"
 
 # Zephyr-Firmware has no configure, compile, nor clean steps
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 CLEANBROKEN = "1"
 
 inherit update-alternatives
