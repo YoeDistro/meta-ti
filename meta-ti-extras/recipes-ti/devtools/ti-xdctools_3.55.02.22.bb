@@ -19,7 +19,7 @@ FILES:${PN}-dev = "${XDC_INSTALL_DIR_RECIPE}"
 BBCLASSEXTEND = "native nativesdk"
 
 INHIBIT_PACKAGE_STRIP = "1"
-INHIBIT_SYSROOT_STRIP = "1"
+INHIBIT_SYSROOT_STRIP = True
 INHIBIT_PACKAGE_DEBUG_SPLIT = "1"
 INSANE_SKIP:${PN}-dev = "libdir dev-elf arch file-rdeps"
 

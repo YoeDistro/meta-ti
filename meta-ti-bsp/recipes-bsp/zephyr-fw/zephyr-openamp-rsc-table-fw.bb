@@ -42,7 +42,7 @@ FILES:${PN} = "${nonarch_base_libdir}/firmware"
 
 # This is used to prevent the build system from stripping the firmwares
 INHIBIT_PACKAGE_STRIP = "1"
-INHIBIT_SYSROOT_STRIP = "1"
+INHIBIT_SYSROOT_STRIP = True
 
 # This is used to prevent the build system from splitting out the firmware debug info into a separate file
 INHIBIT_PACKAGE_DEBUG_SPLIT = "1"
