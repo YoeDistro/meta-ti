@@ -7,7 +7,7 @@ SRC_URI = "git://git.ti.com/git/wilink8-wlan/wl18xx_fw.git;protocol=https;branch
 SRCREV = "5ec05007f2662f460f881c5868311fd3ab7e6e71"
 BRANCH = "master"
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True
 
 do_compile() {
     :

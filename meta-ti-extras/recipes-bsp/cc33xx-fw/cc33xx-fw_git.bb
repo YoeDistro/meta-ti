@@ -7,7 +7,7 @@ SRC_URI = "git://git.ti.com/git/cc33xx-wlan/cc33xx-fw.git;protocol=https;branch=
 
 PV = "1.7.0.323"
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True
 
 do_compile[no_exec] = "1"
 

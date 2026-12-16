@@ -11,7 +11,7 @@ SRC_URI[cuia.sha256sum] = "f16d138a9146fdc7d52cba77bd30596da65835f6ffe4092baf2b3
 
 S = "${UNPACKDIR}/cuia_${CUIA_PV}${CUIA_PVExtra}"
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True
 
 do_compile () {
 	cd ${S}

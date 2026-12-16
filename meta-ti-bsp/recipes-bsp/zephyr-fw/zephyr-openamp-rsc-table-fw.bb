@@ -45,10 +45,10 @@ INHIBIT_PACKAGE_STRIP = "1"
 INHIBIT_SYSROOT_STRIP = True
 
 # This is used to prevent the build system from splitting out the firmware debug info into a separate file
-INHIBIT_PACKAGE_DEBUG_SPLIT = "1"
+INHIBIT_PACKAGE_DEBUG_SPLIT = True
 
 # This is a prebuilt with no external dependencies
-INHIBIT_DEFAULT_DEPS = "1"
+INHIBIT_DEFAULT_DEPS = True
 
 # Disable arch checking as firmware is likely to be a different arch from the Yocto build
 INSANE_SKIP:${PN} += "arch"
@@ -56,7 +56,7 @@ INSANE_SKIP:${PN} += "arch"
 # Zephyr-Firmware has no configure, compile, nor clean steps
 do_configure[noexec] = True
 do_compile[noexec] = True
-CLEANBROKEN = "1"
+CLEANBROKEN = True
 
 inherit update-alternatives
 

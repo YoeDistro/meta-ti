@@ -1,7 +1,7 @@
 require ti-jailhouse.inc
 
 # Inmate binaries are bare-metal; no debug package needed
-INHIBIT_PACKAGE_DEBUG_SPLIT = "1"
+INHIBIT_PACKAGE_DEBUG_SPLIT = True
 
 do_install() {
 
